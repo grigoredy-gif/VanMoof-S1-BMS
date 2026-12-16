@@ -3,9 +3,9 @@
 I'm Edy Grigore, an Electrical Engineering student at the University of Twente
 and a freelance electrical engineer for Segreto E-Bikes NL, a two-person e-bike
 start-up. After a new main controller for the [VanMoof
-S2](https://github.com/grigoredy-gif/VanMoof-S2-ECU) and one for the older S1,
-this is the third VanMoof board: a battery management system (BMS) for a
-36 V pack in the S1.
+S2](https://github.com/grigoredy-gif/VanMoof-S2-ECU) and one for the older
+[S1](https://github.com/grigoredy-gif/VanMoof-S1-ECU), this is the third VanMoof
+board: a battery management system (BMS) for a 36 V pack in the S1.
 
 The design is finished, down to the production files. It was never ordered, and
 that is the most important decision in this repository.
@@ -23,6 +23,10 @@ on the left has no 3D model, so only its solder pads show.*
 
 More detail: [the design choices](docs/design-choices.md) · [why it isn't in a
 bike](#why-i-didnt-order-it)
+
+**The three VanMoof boards:** [ECU S2](https://github.com/grigoredy-gif/VanMoof-S2-ECU) (built, in the bike) ·
+[ECU S1](https://github.com/grigoredy-gif/VanMoof-S1-ECU) (ordered) ·
+S1 BMS (this one: designed, not ordered)
 
 ## Where the project stands (December 2026)
 
